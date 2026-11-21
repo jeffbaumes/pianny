@@ -1,0 +1,7 @@
+# silently hold C4 G4 C5, strike C3 hard, release it after 0.5 s: held strings ring in sympathy
+0.0 hold 60
+0.0 hold 67
+0.0 hold 72
+0.5 on 48 100
+1.0 off 48
+9.0 end

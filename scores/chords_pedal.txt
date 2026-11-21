@@ -1,0 +1,82 @@
+# slow chord progression: arpeggiated, sustain pedal re-pedalled on each chord
+0.00 ped sustain 1
+0.00 on 36 50
+0.09 on 48 56
+0.18 on 55 62
+0.27 on 60 68
+0.36 on 64 74
+0.45 on 67 80
+0.54 on 72 86
+2.20 off 36
+2.20 off 48
+2.20 off 55
+2.20 off 60
+2.20 off 64
+2.20 off 67
+2.20 off 72
+3.00 ped sustain 0
+3.15 ped sustain 1
+3.15 on 33 50
+3.24 on 45 56
+3.33 on 52 62
+3.42 on 57 68
+3.51 on 60 74
+3.60 on 64 80
+3.69 on 69 86
+5.35 off 33
+5.35 off 45
+5.35 off 52
+5.35 off 57
+5.35 off 60
+5.35 off 64
+5.35 off 69
+6.15 ped sustain 0
+6.30 ped sustain 1
+6.30 on 29 50
+6.39 on 41 56
+6.48 on 53 62
+6.57 on 57 68
+6.66 on 60 74
+6.75 on 65 80
+6.84 on 69 86
+8.50 off 29
+8.50 off 41
+8.50 off 53
+8.50 off 57
+8.50 off 60
+8.50 off 65
+8.50 off 69
+9.30 ped sustain 0
+9.45 ped sustain 1
+9.45 on 31 50
+9.54 on 43 56
+9.63 on 55 62
+9.72 on 59 68
+9.81 on 62 74
+9.90 on 65 80
+9.99 on 71 86
+11.65 off 31
+11.65 off 43
+11.65 off 55
+11.65 off 59
+11.65 off 62
+11.65 off 65
+11.65 off 71
+12.45 ped sustain 0
+12.60 ped sustain 1
+12.60 on 36 50
+12.69 on 48 56
+12.78 on 55 62
+12.87 on 60 68
+12.96 on 64 74
+13.05 on 67 80
+13.14 on 76 86
+14.80 off 36
+14.80 off 48
+14.80 off 55
+14.80 off 60
+14.80 off 64
+14.80 off 67
+14.80 off 76
+15.60 ped sustain 0
+18.75 end

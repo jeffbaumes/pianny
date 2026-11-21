@@ -1,0 +1,86 @@
+# same phrase five ways: dry, sustain, half pedal, una corda, sostenuto (held bass chord then dry melody)
+0.00 on 60 72
+0.30 off 60
+0.35 on 64 72
+0.65 off 64
+0.70 on 67 72
+1.00 off 67
+1.05 on 72 72
+1.35 off 72
+1.40 on 67 72
+1.70 off 67
+1.75 on 64 72
+2.05 off 64
+2.10 on 60 72
+2.40 off 60
+6.00 ped sustain 1
+9.40 ped sustain 0
+6.00 on 60 72
+6.30 off 60
+6.35 on 64 72
+6.65 off 64
+6.70 on 67 72
+7.00 off 67
+7.05 on 72 72
+7.35 off 72
+7.40 on 67 72
+7.70 off 67
+7.75 on 64 72
+8.05 off 64
+8.10 on 60 72
+8.40 off 60
+12.00 ped sustain 0.45
+15.40 ped sustain 0
+12.00 on 60 72
+12.30 off 60
+12.35 on 64 72
+12.65 off 64
+12.70 on 67 72
+13.00 off 67
+13.05 on 72 72
+13.35 off 72
+13.40 on 67 72
+13.70 off 67
+13.75 on 64 72
+14.05 off 64
+14.10 on 60 72
+14.40 off 60
+18.00 ped una 1
+21.40 ped una 0
+18.00 on 60 72
+18.30 off 60
+18.35 on 64 72
+18.65 off 64
+18.70 on 67 72
+19.00 off 67
+19.05 on 72 72
+19.35 off 72
+19.40 on 67 72
+19.70 off 67
+19.75 on 64 72
+20.05 off 64
+20.10 on 60 72
+20.40 off 60
+24.00 on 36 70
+24.00 on 43 70
+24.00 on 52 70
+24.30 ped sost 1
+24.50 off 36
+24.50 off 43
+24.50 off 52
+24.90 on 60 72
+25.20 off 60
+25.25 on 64 72
+25.55 off 64
+25.60 on 67 72
+25.90 off 67
+25.95 on 72 72
+26.25 off 72
+26.30 on 67 72
+26.60 off 67
+26.65 on 64 72
+26.95 off 64
+27.00 on 60 72
+27.30 off 60
+29.00 ped sost 0
+35.00 end

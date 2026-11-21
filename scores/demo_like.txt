@@ -1,0 +1,13 @@
+0.0 ped sustain 1
+0.0 on 48 55
+0.18 on 60 63
+0.36 on 64 71
+0.54 on 67 79
+0.72 on 72 99
+2.5 off 48
+2.5 off 60
+2.5 off 64
+2.5 off 67
+2.5 off 72
+3.0 ped sustain 0
+8.0 end

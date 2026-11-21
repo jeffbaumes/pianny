@@ -1,0 +1,4 @@
+# control for sympathetic_test: same strike, no held keys
+0.5 on 48 100
+1.0 off 48
+9.0 end
