@@ -83,5 +83,3 @@ $(OBJ)/airgpu.o: src/airgpu.c src/airgpu.h src/air_internal.h $(OBJ)/airgpu_wgsl
 $(BIN)/airgpu_test: tools/airgpu_test.c $(OBJ)/airgpu.o $(OBJ)/air.o $(OBJ)/pngw.o | $(BIN)
 	$(CC) $(CFLAGS) $(GPUFLAGS) -o $@ tools/airgpu_test.c $(OBJ)/airgpu.o $(OBJ)/air.o $(OBJ)/pngw.o $(LDLIBS) -pthread $(GPULIBS)
 
-$(BIN)/airviz: tools/airviz.c $(OBJ)/airgpu.o $(OBJ)/air.o $(OBJ)/piano.o $(OBJ)/pngw.o $(OBJ)/audioio.o | $(BIN)
-	$(CC) $(CFLAGS) $(GPUFLAGS) $(GLFWF) -o $@ tools/airviz.c $(OBJ)/airgpu.o $(OBJ)/air.o $(OBJ)/piano.o $(OBJ)/pngw.o $(OBJ)/audioio.o $(LDLIBS) -pthread $(GPULIBS) $(GLFWL)

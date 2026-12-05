@@ -1,0 +1,13 @@
+# build products
+/bin/
+/bin2/
+/build/
+# downloaded dependencies and reference recordings (fetch_wgpu.sh, tools/fetch_*.{sh,py})
+/third_party/
+/refs/
+# generated audio, images, logs and the 3D air-model cache
+/out/
+/cache/
+*.wav
+__pycache__/
+.DS_Store

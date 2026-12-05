@@ -187,3 +187,7 @@ scores/     example scores (make_scores.py regenerates them)
 docs/       FIDELITY.md and images
 refs/       recordings (fetched on demand)      out/   generated audio, images, logs
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).  The reference recordings and sampled pianos fetched by `tools/fetch_refs.sh`, `tools/fetch_noise_refs.sh` and `tools/fetch_soundfonts.py` are not part of this repository and keep their own licenses.
